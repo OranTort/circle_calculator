@@ -6,8 +6,7 @@ using namespace std;
 int main (){
 
     const double pi = 3.14;
-    double radius;
-    double area;
+    double radius, area;
 
     cout << "What is the radius of the circle? ";
     cin >> radius;
